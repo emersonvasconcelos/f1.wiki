@@ -22,7 +22,7 @@ MVP-F1
 
 >>[Business Inteligence](https://github.com/emersonvasconcelos/f1/wiki/BI)
 
->>Inteligência Artificial
+>>[Inteligencia_Artificial](https://github.com/emersonvasconcelos/f1/wiki/Inteligencia-Artificial)
 
 >> Notebook Python {Solução de Problemas}
 
