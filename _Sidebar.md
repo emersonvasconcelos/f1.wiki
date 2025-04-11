@@ -2,7 +2,7 @@ MVP-F1
 
 >>[75 Anos Fórmula-1](https://github.com/emersonvasconcelos/f1/wiki/75-Anos-da-F%C3%B3rmula%E2%80%901)
 
->> Objetivo
+>>[Objetivo](https://github.com/emersonvasconcelos/f1/wiki/Objetivo)
 
 >>[Requisitos MVP](https://github.com/emersonvasconcelos/f1/wiki/Requisitos-do-MVP)
 
