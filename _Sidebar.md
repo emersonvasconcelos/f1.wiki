@@ -26,7 +26,7 @@ MVP-F1
 
 >>[Notebook Python](https://github.com/emersonvasconcelos/f1/wiki/Notebook)
 
->> Insights, Estatísticas & Gráficos
+>> Solução Problemas
 
 >> Dashboards
 
