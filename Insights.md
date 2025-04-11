@@ -84,3 +84,13 @@ _**Força Combinada de Python e Spark SQL no Fabric:**_
 * Colaboração: O ambiente compartilhado do Fabric facilita a colaboração entre membros da equipe que podem preferir diferentes linguagens ou ferramentas.
 
 Em resumo, o Microsoft Fabric fornece um ambiente robusto e completo para a análise dos dados históricos da Fórmula 1. A combinação da escalabilidade e poder de processamento do Spark SQL com a flexibilidade e as ricas bibliotecas do Python permite realizar desde a limpeza e validação dos dados até a exploração, modelagem e visualização para gerar insights valiosos e embasar a tomada de decisões sobre a rica história do esporte.
+
+Solução de Problemas MVP-F1:
+
+Perguntas:
+
+Qual o Ranking de Vitórias por Pilotos?
+
+![image](https://github.com/user-attachments/assets/86cc0f86-89f0-40f7-bd2c-2fcae22a61aa)
+
+
