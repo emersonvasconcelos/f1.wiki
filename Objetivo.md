@@ -24,7 +24,7 @@ Tópicos sobre a Coleta de Dados e Processamento:
 * Informações sobre temporadas (ano).
 * Informações sobre circuitos (nome, país).
 
-ETL (Extract, Transform, Load) para o Dataset:
+_**ETL (Extract, Transform, Load) para o Dataset:**_
 
 * Extração: Desenvolver scripts Python para extrair os dados das fontes identificadas (web scraping e leitura de arquivos).
 * Transformação:
@@ -71,4 +71,4 @@ Executar queries SQL diretamente nos dados do Lakehouse para realizar agregaçõ
 * Comparativos entre diferentes eras da Fórmula 1.
 * Filtros interativos por temporada, piloto, equipe e circuito.
 
-Este MVP fornecerá uma base sólida para futuras expansões, como a inclusão de dados mais detalhados (qualificação, voltas mais rápidas, abandonos), a implementação de análises preditivas e a criação de uma interface de usuário mais amigável. O foco inicial é demonstrar a capacidade de integrar diferentes tecnologias para extrair valor dos dados históricos da Fórmula 1.
+**Este MVP-F1 fornecerá uma base sólida para futuras expansões, como a inclusão de dados mais detalhados (qualificação, voltas mais rápidas, abandonos), a implementação de análises preditivas e a criação de uma interface de usuário mais amigável. O foco inicial é demonstrar a capacidade de integrar diferentes tecnologias para extrair valor dos dados históricos da Fórmula 1.**
