@@ -113,6 +113,78 @@ Perguntas:
 
 ![image](https://github.com/user-attachments/assets/6b6d7235-73d6-4573-b4c7-8274f03b26cd)
 
+>> 5. Qual o Número de Vitórias GPs da FERRARI?
+
+![image](https://github.com/user-attachments/assets/51add601-34db-433e-86ce-235b1e26d9cc)
+
+![image](https://github.com/user-attachments/assets/489e78cd-05da-4a53-a455-1d1b6921eecf)
+
+![image](https://github.com/user-attachments/assets/e594f8c6-8229-460b-84bf-80b05448e1f6)
+
+>> 6. Estatistica > Qual o Número de Vitórias GPs por Pilotos ?
+
+![image](https://github.com/user-attachments/assets/6597c08d-91f1-4ab1-b2f5-8de5a520dc8f)
+
+![image](https://github.com/user-attachments/assets/1cbe928e-3d06-42f1-a3fa-5f5d2b1e50d2)
+
+>> 7.  Qual o Número de Vitórias GPs por Ano ?
+
+![image](https://github.com/user-attachments/assets/7efd06df-e309-4f91-90a6-25112ec45cc8)
+
+![image](https://github.com/user-attachments/assets/33e8023e-92b0-4aac-9b91-ae7604d1a4e8)
+
+![image](https://github.com/user-attachments/assets/179fe69f-4d21-4514-93ed-fad37439410b)
+
+![image](https://github.com/user-attachments/assets/b20538f1-8d7e-41f6-98bf-555307da8db7)
+
+>> 8. Classificação Pilotos por Ano.
+
+![image](https://github.com/user-attachments/assets/161e91aa-b1a1-4515-a008-abb6629834db)
+
+![image](https://github.com/user-attachments/assets/0f877cbf-1db6-4a18-b473-db85b4a25eb6)
+
+>> 9. Classificação de Construtores por Ano.
+
+![image](https://github.com/user-attachments/assets/7c16c1e0-cf41-4723-a43c-72e08a0dadd6)
+
+![image](https://github.com/user-attachments/assets/b10adacd-b834-40f0-a1a1-2dab5c0dd34f)
+
+>> 10. Ranking de Pilotos Campeões
+
+![image](https://github.com/user-attachments/assets/9f63dafb-5995-4fd8-8155-fb98835b052a)
+
+>> 11. Estatística de Pilotos mais Vitoriosos
+
+![image](https://github.com/user-attachments/assets/c305bd41-046d-49a2-b932-5ee4f939f0f7)
+
+>> 12. Ranking de Construtores Campeões
+
+![image](https://github.com/user-attachments/assets/709bf111-1d84-4f50-b9c5-091eaaffb8a9)
+
+>> 13. Estatistica de Construtores mais Vitoriosos
+
+![image](https://github.com/user-attachments/assets/8914a09f-4868-4e7b-a815-464addacbc99)
+
+![image](https://github.com/user-attachments/assets/4205ebd4-1be5-4875-8db8-2bcd94f3caa3)
+
+>> 14. Estatistica de Campeonato de Construtores por Ano
+
+![image](https://github.com/user-attachments/assets/a74c54b8-ddd7-486d-85d4-c44120c36bba)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
