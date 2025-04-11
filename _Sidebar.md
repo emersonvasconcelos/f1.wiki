@@ -16,7 +16,7 @@ MVP-F1
 
 >>[ETL](https://github.com/emersonvasconcelos/f1/wiki/Carga-ETL)
 
->> Data_Lake {Microsoft Fabric + Power BI}
+>> Data_Lake
 
 >> Análise de Dados {Bronze, Prata e Ouro}
 
