@@ -12,7 +12,7 @@ MVP-F1
 
 >>[Coleta](https://github.com/emersonvasconcelos/f1/wiki/Coleta)
 
->> Modelagem {CSV > Dbeaver > PostgreSQL > Fabric}
+>> Modelagem de Dados
 
 >> Carga ETL
 
