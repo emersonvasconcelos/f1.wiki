@@ -5,7 +5,7 @@
 
 
 
-**Momentos Marcantes de Pilotos e Equipes de Construtores Vitoriosos nos 75 Anos de Fórmula 1 (Resumo em Tópicos):**
+**Momentos Marcantes de Pilotos e Equipes de Construtores Vitoriosos nos 75 Anos de Fórmula-1:**
 **Pilotos:**
 
 **_Anos 50: A Era dos Pioneiros e a Ascensão de Fangio:_**
