@@ -22,6 +22,8 @@ MVP-F1
 
 >>[Business Inteligence](https://github.com/emersonvasconcelos/f1/wiki/BI)
 
+>>Inteligência Artificial
+
 >> Notebook Python {Solução de Problemas}
 
 >> Insights, Estatísticas & Gráficos
