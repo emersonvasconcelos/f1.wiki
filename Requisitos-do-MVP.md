@@ -114,22 +114,22 @@ Aqui, podem ser utilizadas bibliotecas Python vistas na disciplina Análise Expl
 
 **Critérios de avaliação**
 
-_* Objetivo (1,0 pt). O objetivo do trabalho deve ser muito bem detalhado; é um planejamento do trabalho, contendo de forma clara e objetiva o problema a ser resolvido e as perguntas de negócio a serem respondidas. Será avaliada a qualidade desta descrição._
+_* **Objetivo (1,0 pt).** O objetivo do trabalho deve ser muito bem detalhado; é um planejamento do trabalho, contendo de forma clara e objetiva o problema a ser resolvido e as perguntas de negócio a serem respondidas. Será avaliada a qualidade desta descrição._
 
-_* Coleta (0,5 pt). Será avaliada a documentação sobre a coleta dos conjuntos de dados e a persistência dos mesmos na plataforma de nuvem._
+_* **Coleta (0,5 pt).** Será avaliada a documentação sobre a coleta dos conjuntos de dados e a persistência dos mesmos na plataforma de nuvem._
 
-_* Modelagem (2,0 pt). Será avaliada a qualidade da modelagem dos dados (1,0 pt) e documentação do Catálogo de Dados (1,0 pt)._
+_* **Modelagem (2,0 pt).** Será avaliada a qualidade da modelagem dos dados (1,0 pt) e documentação do Catálogo de Dados (1,0 pt)._
 
-_* Carga (1,0 pt). Será avaliada a qualidade da documentação da carga dos dados, bem como a corretude e persistência dos dados na plataforma de nuvem após a carga._
+_* **Carga (1,0 pt).** Será avaliada a qualidade da documentação da carga dos dados, bem como a corretude e persistência dos dados na plataforma de nuvem após a carga._
 
-_* Análise (3,0 pt). Serão avaliados a análise de qualidade dos dados (1,0 pt) e da solução do problema de forma correta (0 pt) e bem analisada pela discussão a partir das respostas obtidas (1,0 pt)._
+_* **Análise (3,0 pt).** Serão avaliados a análise de qualidade dos dados (1,0 pt) e da solução do problema de forma correta (1 pt) e bem analisada pela discussão a partir das respostas obtidas (1,0 pt)._
 
-_* Autoavaliação (0,5 pt). Será avaliada a autoavaliação do aluno com as questões pertinentes sobre o atingimento de seus objetivos traçados no início do trabalho._
+_* **Autoavaliação (0,5 pt).** Será avaliada a autoavaliação do aluno com as questões pertinentes sobre o atingimento de seus objetivos traçados no início do trabalho._
 
-_* Capricho (2,0 pt). Aqui serão avaliados o capricho e a qualidade geral do trabalho como um todo de forma subjetiva._
+_* **Capricho (2,0 pt).** Aqui serão avaliados o capricho e a qualidade geral do trabalho como um todo de forma subjetiva._
 
 
-Datas Importantes
+**Datas Importantes! **
 
 27/02: Orientação inicial do MVP.
 
