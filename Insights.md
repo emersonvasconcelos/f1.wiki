@@ -89,8 +89,31 @@ Solução de Problemas MVP-F1:
 
 Perguntas:
 
-Qual o Ranking de Vitórias por Pilotos?
+>> 1. Qual o Ranking de Vitórias por Pilotos?
 
 ![image](https://github.com/user-attachments/assets/86cc0f86-89f0-40f7-bd2c-2fcae22a61aa)
+
+![image](https://github.com/user-attachments/assets/daab4cf8-4be8-4563-a259-4bfb221d0bd9)
+
+>> 2. Quais são todas as Equipes que participaram na F1 ao longo de 75 anos?
+
+![image](https://github.com/user-attachments/assets/43263294-b17d-482e-92aa-84d13e86353b)
+
+>> 3. Quais são Todos os Status de Telemetria?
+
+![image](https://github.com/user-attachments/assets/f528c9f6-7c7d-464f-a925-d14be5fb1a10)
+
+>> 4. Qual o Ranking de Vitórias por Construtores ?
+
+![image](https://github.com/user-attachments/assets/0b27efcc-b490-4cdd-8018-17b0d9aaba5f)
+
+![image](https://github.com/user-attachments/assets/c18d1213-59fd-4c62-bb97-2fa4c0e3edc7)
+
+![image](https://github.com/user-attachments/assets/66127dab-1a6b-4f7b-9d09-150c45d39e62)
+
+![image](https://github.com/user-attachments/assets/6b6d7235-73d6-4573-b4c7-8274f03b26cd)
+
+
+
 
 
