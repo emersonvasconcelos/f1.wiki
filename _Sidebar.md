@@ -18,7 +18,7 @@ MVP-F1
 
 >>[Data_Lake](https://github.com/emersonvasconcelos/f1/wiki/Data_Lake_MVP%E2%80%90F1)
 
->> Análise de Dados {Bronze, Prata e Ouro}
+>>[Analise de Dados](https://github.com/emersonvasconcelos/f1/wiki/Analise_Dados)
 
 >> Notebook Python {Solução de Problemas}
 
