@@ -12,7 +12,7 @@ MVP-F1
 
 >>[Coleta](https://github.com/emersonvasconcelos/f1/wiki/Coleta)
 
->> Modelagem de Dados
+>>[Modelagem de Dados](https://github.com/emersonvasconcelos/f1/wiki/Modelagem-de-Dados)
 
 >> Carga ETL
 
