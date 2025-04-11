@@ -36,12 +36,19 @@ Escolha uma base de dados para utilizar em seu MVP de forma que se possa atingir
 Há inúmeras bases de dados gratuitas disponíveis na web, por exemplo:
 
 Google Cloud Public Datasets (https://cloud.google.com/datasets)
+
 Kaggle (https://www.kaggle.com/datasets)
+
 Portal da Transparência (https://portaldatransparencia.gov.br/)
+
 IMDB (https://datasets.imdbws.com/)
+
 Tableau (https://www.tableau.com/learn/articles/free-public-data-sets)
+
 Stanford Large Network Dataset Collection (https://snap.stanford.edu/data/index.html)
+
 Yelp Open Dataset (https://www.yelp.ca/dataset)
+
 Discutiremos sobre bases de dados abertas disponíveis para o MVP no Discord e iremos montar colaborativamente um repositório de possibilidades.
 
 Caso haja uma licença de uso para o conjunto de dados escolhido, isto deve constar na documentação do MVP.
