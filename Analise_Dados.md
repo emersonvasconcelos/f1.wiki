@@ -3,9 +3,12 @@
 DataLake MVP-F1: 75 Anos de Estatísticas da Fórmula 1 (Arquitetura em 3 Camadas)
 Este tópico detalha a arquitetura de um DataLake para o MVP-F1, abrangendo 75 anos de estatísticas da Fórmula 1, organizado em três camadas distintas: Bronze, Prata e Ouro. Essa arquitetura visa otimizar a ingestão, o processamento, a qualidade dos dados e a geração de insights para análise e tomada de decisões, utilizando Spark SQL e Python para visualização em gráficos e dashboards.
 
+
 ![image](https://github.com/user-attachments/assets/d134f0af-3cec-44e6-b9c3-e863e3f78962)
 
-![image](https://github.com/user-attachments/assets/7e10cb04-f2bd-4eda-8455-ce93840e6566)
+
+![image](https://github.com/user-attachments/assets/82972d2e-28df-4b1b-a3be-4fd88b3303e7)
+
 
 ![image](https://github.com/user-attachments/assets/01c8593f-d6f4-40ce-b970-46ef2c4b1fa0)
 
