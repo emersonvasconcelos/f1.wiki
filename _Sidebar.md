@@ -24,7 +24,7 @@ MVP-F1
 
 >>[Inteligencia_Artificial](https://github.com/emersonvasconcelos/f1/wiki/Inteligencia-Artificial)
 
->> Notebook Python
+>>[Notebook Python](https://github.com/emersonvasconcelos/f1/wiki/Notebook)
 
 >> Insights, Estatísticas & Gráficos
 
