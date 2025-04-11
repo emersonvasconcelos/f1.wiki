@@ -20,7 +20,7 @@ MVP-F1
 
 >>[Analise de Dados](https://github.com/emersonvasconcelos/f1/wiki/Analise_Dados)
 
->> Business Inteligence
+>>[Business Inteligence](https://github.com/emersonvasconcelos/f1/wiki/BI)
 
 >> Notebook Python {Solução de Problemas}
 
