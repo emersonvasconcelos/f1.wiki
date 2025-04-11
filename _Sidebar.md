@@ -22,7 +22,7 @@ MVP-F1
 
 >> Notebook Python {Solução de Problemas}
 
->> Estatísticas & Gráficos
+>> Insights, Estatísticas & Gráficos
 
 >> Dashboards
 
