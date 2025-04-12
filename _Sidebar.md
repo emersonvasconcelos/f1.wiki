@@ -28,7 +28,7 @@ MVP-F1
 
 >>[Solução Problemas](https://github.com/emersonvasconcelos/f1/wiki/Insights)
 
->> Dashboards
+>>[Dashboards](https://github.com/emersonvasconcelos/f1/wiki/Dashboards)
 
 >> AWS
 
