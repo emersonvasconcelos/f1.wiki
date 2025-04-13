@@ -2,6 +2,9 @@
 
 Insights com Resultados Classificação Construtores & Pilotos por Temporada {2024}
 
+![image](https://github.com/user-attachments/assets/47a608a7-bd05-4df2-9fda-430a63bec3a9)
+
+
 ![image](https://github.com/user-attachments/assets/19b34178-4c77-4c9e-9554-c82a89d2152e)
 
 ![image](https://github.com/user-attachments/assets/78219068-3dd7-42d6-97ab-0dd8487f0d88)
