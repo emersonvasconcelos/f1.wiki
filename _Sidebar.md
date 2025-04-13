@@ -34,4 +34,4 @@ MVP-F1
 
 >>[GitHub](https://github.com/emersonvasconcelos/f1/wiki/GitHub)
 
->>[F1-Puma](https://github.com/emersonvasconcelos/f1/wiki/F1%E2%80%90Puma)
+>>[Auto-Avaliação](https://github.com/emersonvasconcelos/f1/wiki/F1%E2%80%90Puma)
