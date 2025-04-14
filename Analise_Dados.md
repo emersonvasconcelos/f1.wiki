@@ -234,6 +234,7 @@ pilot_career_info_df.write.mode("overwrite").format("delta").saveAsTable("gold.p
 
 print("Tabela de estatísticas de carreira dos pilotos criada na Camada Ouro.")
 pilot_career_info_df.show(truncate=False)
+
 6. Otimizações e Considerações:
 
 Formato Delta Lake: Certifique-se de salvar todas as tabelas da Camada Ouro no formato Delta Lake para aproveitar seus benefícios (transações ACID, versionamento, otimizações de leitura/escrita).
@@ -243,21 +244,27 @@ Documentação: Documente o propósito de cada tabela na Camada Ouro e as transf
 Qualidade dos Dados: A Camada Ouro depende da qualidade dos dados nas camadas Bronze e Prata. Garanta que os dados foram devidamente limpos e transformados nas camadas anteriores.
 Modelagem Dimensional: Pense em como modelar seus dados na Camada Ouro para facilitar as consultas analíticas. Tabelas de fatos (por exemplo, resultados de corridas) podem ser desnormalizadas com informações de dimensões (pilotos, construtores, circuitos, temporadas).
 
-Após criar a Camada Ouro, você poderá:
+**Após criar a Camada Ouro, você poderá:**
 
-Conectar ferramentas de visualização: Utilize o Power BI (integrado ao Microsoft Fabric) ou outras ferramentas para se conectar ao Lakehouse e construir dashboards e relatórios utilizando as tabelas da Camada Ouro.
-Realizar análises avançadas: Execute consultas Spark SQL diretamente nas tabelas da Camada Ouro para obter insights mais profundos sobre os dados da Fórmula 1.
-Compartilhar os dados: Compartilhe o Lakehouse ou tabelas específicas da Camada Ouro com outros usuários ou aplicações.
-Ao seguir estas etapas e adaptando-as às necessidades específicas do seu MVP-F1, você construirá uma Camada Ouro valiosa e pronta para o consumo no seu Data Lake MVP-F1 no Microsoft Fabric. Lembre-se de executar as células do seu Notebook Python no Microsoft Fabric para criar as tabelas na Camada Ouro.
+* 1. Conectar ferramentas de visualização: Utilize o Power BI (integrado ao Microsoft Fabric) ou outras ferramentas para se conectar ao Lakehouse e construir dashboards e relatórios utilizando as tabelas da Camada Ouro.
 
-Spark SQL e Python:
-Utilizados para implementar a lógica de modelagem Snowflake, agregações e cálculos complexos.
-Criação de tabelas e visões analíticas utilizando Spark SQL.
-DataFrames do PySpark para manipulação e agregação dos dados.
-Notebooks Python para explorar os dados modelados e realizar análises específicas antes da visualização.
-Potencializando Insights e Tomada de Decisões:
+* 2. Realizar análises avançadas: Execute consultas Spark SQL diretamente nas tabelas da Camada Ouro para obter insights mais profundos sobre os dados da Fórmula 1.
+* 3. Compartilhar os dados: Compartilhe o Lakehouse ou tabelas específicas da Camada Ouro com outros usuários ou aplicações.
+* 4. Ao seguir estas etapas e adaptando-as às necessidades específicas do seu MVP-F1, você construirá uma Camada Ouro valiosa e pronta para o consumo no seu Data Lake MVP-F1 no Microsoft Fabric. Lembre-se de executar as células do seu Notebook Python no Microsoft Fabric para criar as tabelas na Camada Ouro.
 
-Consultas Spark SQL: A camada Ouro, com seu modelo Snowflake otimizado, permite realizar consultas Spark SQL eficientes para responder a perguntas de negócios e gerar insights:
+**Spark SQL e Python:**
+
+* Utilizados para implementar a lógica de modelagem Snowflake, agregações e cálculos complexos.
+
+* Criação de tabelas e visões analíticas utilizando Spark SQL.
+
+* DataFrames do PySpark para manipulação e agregação dos dados.
+
+* Notebooks Python para explorar os dados modelados e realizar análises específicas antes da visualização.
+
+* Potencializando Insights e Tomada de Decisões:
+
+**Consultas Spark SQL: A camada Ouro, com seu modelo Snowflake otimizado, permite realizar consultas Spark SQL eficientes para responder a perguntas de negócios e gerar insights:**
 
 * "Quais pilotos tiveram o melhor desempenho (mais vitórias) na década de 1990?"
 * "Qual equipe teve a maior média de pontos por corrida em circuitos de rua?"
