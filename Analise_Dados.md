@@ -237,12 +237,17 @@ pilot_career_info_df.show(truncate=False)
 
 6. Otimizações e Considerações:
 
-Formato Delta Lake: Certifique-se de salvar todas as tabelas da Camada Ouro no formato Delta Lake para aproveitar seus benefícios (transações ACID, versionamento, otimizações de leitura/escrita).
-Particionamento: Considere particionar as tabelas da Camada Ouro por colunas relevantes (por exemplo, seasonId) para melhorar o desempenho das consultas, especialmente se você realizar muitas análises por temporada.
-Nomeação das Tabelas: Use uma convenção de nomenclatura clara e consistente para as tabelas da Camada Ouro (por exemplo, gold.pilot_ranking_wins, gold.constructor_career_stats).
-Documentação: Documente o propósito de cada tabela na Camada Ouro e as transformações aplicadas para criá-las.
-Qualidade dos Dados: A Camada Ouro depende da qualidade dos dados nas camadas Bronze e Prata. Garanta que os dados foram devidamente limpos e transformados nas camadas anteriores.
-Modelagem Dimensional: Pense em como modelar seus dados na Camada Ouro para facilitar as consultas analíticas. Tabelas de fatos (por exemplo, resultados de corridas) podem ser desnormalizadas com informações de dimensões (pilotos, construtores, circuitos, temporadas).
+* 1. Formato Delta Lake: Certifique-se de salvar todas as tabelas da Camada Ouro no formato Delta Lake para aproveitar seus benefícios (transações ACID, versionamento, otimizações de leitura/escrita).
+
+* 2. Particionamento: Considere particionar as tabelas da Camada Ouro por colunas relevantes (por exemplo, seasonId) para melhorar o desempenho das consultas, especialmente se você realizar muitas análises por temporada.
+
+* 3. Nomeação das Tabelas: Use uma convenção de nomenclatura clara e consistente para as tabelas da Camada Ouro (por exemplo, gold.pilot_ranking_wins, gold.constructor_career_stats).
+
+* 4. Documentação: Documente o propósito de cada tabela na Camada Ouro e as transformações aplicadas para criá-las.
+
+* 5. Qualidade dos Dados: A Camada Ouro depende da qualidade dos dados nas camadas Bronze e Prata. Garanta que os dados foram devidamente limpos e transformados nas camadas anteriores.
+
+* 6. Modelagem Dimensional: Pense em como modelar seus dados na Camada Ouro para facilitar as consultas analíticas. Tabelas de fatos (por exemplo, resultados de corridas) podem ser desnormalizadas com informações de dimensões (pilotos, construtores, circuitos, temporadas).
 
 **Após criar a Camada Ouro, você poderá:**
 
@@ -267,10 +272,15 @@ Modelagem Dimensional: Pense em como modelar seus dados na Camada Ouro para faci
 **Consultas Spark SQL: A camada Ouro, com seu modelo Snowflake otimizado, permite realizar consultas Spark SQL eficientes para responder a perguntas de negócios e gerar insights:**
 
 * "Quais pilotos tiveram o melhor desempenho (mais vitórias) na década de 1990?"
+
 * "Qual equipe teve a maior média de pontos por corrida em circuitos de rua?"
+
 * "Como a confiabilidade dos carros (taxa de abandonos) evoluiu ao longo das diferentes eras da F1?"
+
 * "Quais nacionalidades de pilotos e equipes foram mais bem-sucedidas historicamente?"
+
 * Consultas complexas envolvendo joins entre as tabelas de fatos e dimensões para análises multidimensionais.
+
 * Análise com Python: Notebooks Python integrados ao Microsoft Fabric podem ser usados para:
 
 Realizar análises estatísticas mais avançadas sobre os dados da camada Ouro.
