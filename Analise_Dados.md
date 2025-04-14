@@ -280,11 +280,17 @@ Criar visualizações personalizadas e explorar relações complexas nos dados.
 **Gráficos e Dashboards (Microsoft Fabric e Power BI):**
 
 **Power BI: Conectar-se diretamente às tabelas da camada Ouro (Delta Tables) para criar dashboards interativos e visualizações ricas:**
+
 **Rankings dinâmicos de pilotos e equipes.**
+
 **Gráficos de linha mostrando a evolução do desempenho ao longo do tempo.**
+
 **Mapas interativos mostrando o sucesso em diferentes circuitos.**
+
 **Dashboards de resumo com KPIs chave (total de títulos, vitórias, etc.).**
+
 **Filtros e segmentações para permitir a exploração detalhada dos dados.**
+
 **Notebook Python: Utilizar bibliotecas de visualização (Matplotlib, Seaborn, Plotly) para gerar gráficos personalizados e incorporá-los em relatórios ou dashboards.**
 
 **Benefícios da Arquitetura em 3 Camadas:**
