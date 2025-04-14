@@ -101,6 +101,155 @@ Organização em tabelas lógicas (Delta Tables) otimizadas para consultas anal�
 
 Formato de arquivo Parquet com particionamento e clustering otimizados para os padrões de consulta esperados.
 
+Criando a Camada Ouro do MVP-F1 no Data Lake MVP-F1 no Microsoft Fabric
+Assumindo que você já possui um Data Lakehouse chamado "MVP-F1" no seu workspace do Microsoft Fabric e que as camadas Bronze e Prata já foram construídas com os dados relevantes da Fórmula 1, vamos detalhar os passos para criar a Camada Ouro.
+
+Objetivo da Camada Ouro no MVP-F1:
+
+A Camada Ouro terá como foco fornecer dados altamente refinados e modelados para atender a casos de uso específicos do seu MVP-F1. Alguns exemplos de dados que podem residir na Camada Ouro incluem:
+
+Ranking de Pilotos: Listagem dos pilotos ordenados por diferentes métricas (vitórias, pódios, pontos totais, etc.).
+Ranking de Construtores: Listagem dos construtores ordenados por diferentes métricas (vitórias, pódios, pontos totais, etc.).
+Estatísticas Agregadas: Resumos estatísticos por piloto, construtor, temporada, corrida, etc.
+Tabelas de Dimensão: Tabelas desnormalizadas e otimizadas para consultas analíticas (por exemplo, pilotos com informações demográficas e estatísticas de carreira).
+Passos para Construir a Camada Ouro:
+
+Utilizaremos um Notebook Python no Microsoft Fabric para ler os dados da Camada Prata, aplicar transformações e agregá-los para criar as tabelas da Camada Ouro, persistindo-as no formato Delta Lake.
+
+1. Conectar ao Lakehouse MVP-F1:
+
+Python
+
+# Nome do seu Lakehouse
+lakehouse_name = "MVP-F1"
+
+# Ponto de montagem do Lakehouse (se necessário)
+mount_point = f"/mnt/{lakehouse_name}"
+
+# Se o Lakehouse ainda não estiver montado, execute o seguinte:
+# mssparkutils.fs.mount(f"abfss://seu_container@seu_storage_account.dfs.core.windows.net/{lakehouse_name}", mount_point)
+
+# Acessar o catálogo do Spark e selecionar o database padrão
+spark.sql(f"USE CATALOG {lakehouse_name}")
+spark.sql("USE DATABASE default") # Ou o database onde suas tabelas Prata estão
+2. Carregar Dados da Camada Prata:
+
+Identifique as tabelas da Camada Prata que contêm os dados necessários para construir a Camada Ouro. Por exemplo, você pode ter tabelas como race_results_silver, drivers_silver, constructors_silver, seasons_silver, etc.
+
+Python
+
+# Carregar as tabelas da Camada Prata
+race_results_df_silver = spark.table("silver.race_results") # Assumindo que suas tabelas Prata estão no database 'silver'
+drivers_df_silver = spark.table("silver.drivers")
+constructors_df_silver = spark.table("silver.constructors")
+seasons_df_silver = spark.table("silver.seasons")
+
+# Exibir os schemas para entender a estrutura dos dados
+race_results_df_silver.printSchema()
+drivers_df_silver.printSchema()
+constructors_df_silver.printSchema()
+seasons_df_silver.printSchema()
+3. Criar Tabelas de Ranking de Pilotos:
+
+Aqui, vamos criar uma tabela de ranking de pilotos com base no número total de vitórias. Você pode expandir isso para incluir outras métricas.
+
+Python
+
+from pyspark.sql import functions as F
+from pyspark.sql.window import Window
+
+# Filtrar resultados onde a posição é 1 (vitória)
+pilot_wins_df = race_results_df_silver.filter(F.col("position") == 1) \
+    .groupBy("driverId") \
+    .agg(F.count("*").alias("total_wins"))
+
+# Juntar com a tabela de pilotos para obter o nome completo
+pilot_ranking_df = pilot_wins_df.join(drivers_df_silver, "driverId", "inner") \
+    .select("driverRef", F.concat_ws(" ", "firstName", "lastName").alias("full_name"), "total_wins") \
+    .orderBy(F.col("total_wins").desc())
+
+# Adicionar uma coluna de ranking
+window_spec = Window.orderBy(F.col("total_wins").desc())
+pilot_ranking_df = pilot_ranking_df.withColumn("rank", F.rank().over(window_spec))
+
+# Persistir na Camada Ouro
+gold_path = f"{mount_point}/gold"
+pilot_ranking_df.write.mode("overwrite").format("delta").saveAsTable("gold.pilot_ranking_wins")
+
+print("Tabela de ranking de pilotos por vitórias criada na Camada Ouro.")
+pilot_ranking_df.show(truncate=False)
+4. Criar Tabelas de Ranking de Construtores:
+
+Similarmente, vamos criar uma tabela de ranking de construtores com base no número total de vitórias.
+
+Python
+
+# Filtrar resultados onde a posição é 1 (vitória)
+constructor_wins_df = race_results_df_silver.filter(F.col("position") == 1) \
+    .groupBy("constructorId") \
+    .agg(F.count("*").alias("total_wins"))
+
+# Juntar com a tabela de construtores para obter o nome
+constructor_ranking_df = constructor_wins_df.join(constructors_df_silver, "constructorId", "inner") \
+    .select("constructorRef", "name", "total_wins") \
+    .orderBy(F.col("total_wins").desc())
+
+# Adicionar uma coluna de ranking
+window_spec = Window.orderBy(F.col("total_wins").desc())
+constructor_ranking_df = constructor_ranking_df.withColumn("rank", F.rank().over(window_spec))
+
+# Persistir na Camada Ouro
+constructor_ranking_df.write.mode("overwrite").format("delta").saveAsTable("gold.constructor_ranking_wins")
+
+print("Tabela de ranking de construtores por vitórias criada na Camada Ouro.")
+constructor_ranking_df.show(truncate=False)
+
+5. Criar Outras Tabelas da Camada Ouro (Exemplos):
+
+Você pode criar outras tabelas na Camada Ouro para atender a diferentes necessidades de análise:
+
+Pilotos com Estatísticas de Carreira: Juntar informações de pilotos com estatísticas agregadas de suas participações (total de corridas, pódios, pontos, etc.).
+Resultados Detalhados por Temporada: Agregar resultados de corridas por temporada, incluindo informações de pilotos, construtores e pontuações.
+Tabelas de Dimensão Desnormalizadas: Criar tabelas que combinem informações de diferentes entidades para facilitar consultas (por exemplo, uma tabela de "Resultados de Corrida Detalhados" com informações de piloto, construtor, circuito e temporada).
+Exemplo de Criação de Tabela de Pilotos com Estatísticas de Carreira:
+
+Python
+
+# Calcular estatísticas de carreira dos pilotos
+pilot_career_stats_df = race_results_df_silver.groupBy("driverId") \
+    .agg(
+        F.count("*").alias("total_races"),
+        F.sum(F.col("points")).alias("total_points"),
+        F.sum(F.when(F.col("position") <= 3, 1).otherwise(0)).alias("total_podiums"),
+        F.sum(F.when(F.col("position") == 1, 1).otherwise(0)).alias("total_wins")
+    )
+
+# Juntar com a tabela de pilotos
+pilot_career_info_df = drivers_df_silver.join(pilot_career_stats_df, "driverId", "inner") \
+    .select("driverRef", F.concat_ws(" ", "firstName", "lastName").alias("full_name"), "*") \
+    .drop("driverId", "firstName", "lastName")
+
+# Persistir na Camada Ouro
+pilot_career_info_df.write.mode("overwrite").format("delta").saveAsTable("gold.pilot_career_stats")
+
+print("Tabela de estatísticas de carreira dos pilotos criada na Camada Ouro.")
+pilot_career_info_df.show(truncate=False)
+6. Otimizações e Considerações:
+
+Formato Delta Lake: Certifique-se de salvar todas as tabelas da Camada Ouro no formato Delta Lake para aproveitar seus benefícios (transações ACID, versionamento, otimizações de leitura/escrita).
+Particionamento: Considere particionar as tabelas da Camada Ouro por colunas relevantes (por exemplo, seasonId) para melhorar o desempenho das consultas, especialmente se você realizar muitas análises por temporada.
+Nomeação das Tabelas: Use uma convenção de nomenclatura clara e consistente para as tabelas da Camada Ouro (por exemplo, gold.pilot_ranking_wins, gold.constructor_career_stats).
+Documentação: Documente o propósito de cada tabela na Camada Ouro e as transformações aplicadas para criá-las.
+Qualidade dos Dados: A Camada Ouro depende da qualidade dos dados nas camadas Bronze e Prata. Garanta que os dados foram devidamente limpos e transformados nas camadas anteriores.
+Modelagem Dimensional: Pense em como modelar seus dados na Camada Ouro para facilitar as consultas analíticas. Tabelas de fatos (por exemplo, resultados de corridas) podem ser desnormalizadas com informações de dimensões (pilotos, construtores, circuitos, temporadas).
+
+Após criar a Camada Ouro, você poderá:
+
+Conectar ferramentas de visualização: Utilize o Power BI (integrado ao Microsoft Fabric) ou outras ferramentas para se conectar ao Lakehouse e construir dashboards e relatórios utilizando as tabelas da Camada Ouro.
+Realizar análises avançadas: Execute consultas Spark SQL diretamente nas tabelas da Camada Ouro para obter insights mais profundos sobre os dados da Fórmula 1.
+Compartilhar os dados: Compartilhe o Lakehouse ou tabelas específicas da Camada Ouro com outros usuários ou aplicações.
+Ao seguir estas etapas e adaptando-as às necessidades específicas do seu MVP-F1, você construirá uma Camada Ouro valiosa e pronta para o consumo no seu Data Lake MVP-F1 no Microsoft Fabric. Lembre-se de executar as células do seu Notebook Python no Microsoft Fabric para criar as tabelas na Camada Ouro.
+
 Spark SQL e Python:
 Utilizados para implementar a lógica de modelagem Snowflake, agregações e cálculos complexos.
 Criação de tabelas e visões analíticas utilizando Spark SQL.
