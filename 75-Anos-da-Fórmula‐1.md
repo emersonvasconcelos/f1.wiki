@@ -22,11 +22,19 @@ _**Anos 60: A Chegada de Clark e a Revolução Técnica:**_
 
 _**Anos 70: A Era de Ouro e a Tragédia:**_
 
+![image](https://github.com/user-attachments/assets/d04c94e4-de45-4991-9aae-bb8503112588)
+
+![image](https://github.com/user-attachments/assets/b31894f5-1c3a-4308-b962-31827c9b625e)
+
+![image](https://github.com/user-attachments/assets/8b1c48b6-01b2-4299-8c10-4da5ed179bb0)
+
 * A ascensão de lendas como Niki Lauda, James Hunt, Emerson Fittipaldi e Jody Scheckter.
 * Rivalidades intensas e personalidades marcantes dentro e fora das pistas.
 * Aumento da preocupação com a segurança após acidentes trágicos.
 
 _**Anos 80: A Era Turbo e a Rivalidade Senna-Prost:**_
+
+![image](https://github.com/user-attachments/assets/122f47b6-201e-4c77-b7dd-1a7f37311b64)
 
 * A introdução dos motores turbo e o domínio da McLaren com Alain Prost e Ayrton Senna.
 * Uma das maiores rivalidades da história do automobilismo, elevando o nível da competição.
@@ -34,11 +42,19 @@ _**Anos 80: A Era Turbo e a Rivalidade Senna-Prost:**_
 
 _**Anos 90: A Continuação da Rivalidade e a Chegada de Schumacher:**_
 
+![image](https://github.com/user-attachments/assets/c11d7fef-95bd-42b7-a691-0113e60997cd)
+
 * Ayrton Senna conquista mais um título antes de sua trágica morte.
 * A ascensão de Michael Schumacher e o início de sua era de domínio.
 * Damon Hill e Jacques Villeneuve como campeões em meio à transição de poder.
 
 _**Anos 2000: O Domínio Schumacher-Ferrari:**_
+
+![image](https://github.com/user-attachments/assets/4da6ae17-4cae-4acf-adb6-bde2d1cb84ce)
+
+![image](https://github.com/user-attachments/assets/d82de074-abb8-4528-9001-c25dae296bb0)
+
+![image](https://github.com/user-attachments/assets/6749f081-880f-4d2f-be16-a4fac9917308)
 
 * Michael Schumacher e a Ferrari estabelecem um recorde de domínio com múltiplos títulos consecutivos.
 * A parceria entre piloto, equipe e engenheiros atinge um nível de excelência.
@@ -46,11 +62,24 @@ _**Anos 2000: O Domínio Schumacher-Ferrari:**_
 
 _**Anos 2010: A Era da Nova Geração e o Domínio Red Bull:**_
 
+![image](https://github.com/user-attachments/assets/f394f938-8b93-4a12-a09b-2d97d4ca9487)
+
+![image](https://github.com/user-attachments/assets/61f5d612-450b-4650-8948-ba31384e725e)
+
+![image](https://github.com/user-attachments/assets/4a4d5949-6928-479a-ac1e-3b5c808dbd45)
+
 * Sebastian Vettel e a Red Bull Racing conquistam múltiplos campeonatos com grande eficiência aerodinâmica.
 * A chegada de Lewis Hamilton como um dos principais nomes da década.
 * Aumento da complexidade dos regulamentos e da tecnologia híbrida.
 
 _**Anos 2020: A Era Híbrida e o Domínio Mercedes-Hamilton, seguido por Verstappen:**_
+
+![image](https://github.com/user-attachments/assets/7e08023c-b43c-478f-8b1c-48726816c2c6)
+
+![image](https://github.com/user-attachments/assets/5cd67a0d-b1eb-4864-9567-ee806e1deba4)
+
+![image](https://github.com/user-attachments/assets/428de137-6d67-4d10-b71c-776211903b81)
+
 
 * Lewis Hamilton e a Mercedes estabelecem um novo período de domínio, quebrando recordes de títulos.
 * A ascensão de Max Verstappen e a quebra da hegemonia Mercedes, culminando em múltiplos campeonatos.
