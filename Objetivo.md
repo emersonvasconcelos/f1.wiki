@@ -2,7 +2,13 @@
 
 **# MVP-F1: Análise de Dados e Estatísticas dos 75 Anos da Fórmula 1**
 
+>> Arquitetura do MVP-F1
+
 ![image](https://github.com/user-attachments/assets/295a9712-17aa-4c5f-867e-a4ed35c3d3ba)
+
+
+
+![image](https://github.com/user-attachments/assets/361c390a-e246-4dc0-b369-b3d71289cddd)
 
 **>> Link MVP-F1 Microsoft Fabric**
 https://app.powerbi.com/links/0WuR7JDpec?ctid=e77880d6-8120-45f3-ba0f-414e143d43c7&pbi_source=linkShare&language=pt-BR&clientSideAuth=0&experience=fabric-developer
