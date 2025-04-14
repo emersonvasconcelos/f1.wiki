@@ -287,6 +287,20 @@ Perg | Notebook   MVP_F1_Ranking_Vitorias { Spark SQL } | Análise
 
 ![image](https://github.com/user-attachments/assets/a74c54b8-ddd7-486d-85d4-c44120c36bba)
 
+>> 15. Estatistica de Vitorias de Senna durante os 10 anos que Pilotou de 1984 a 1994
+
+![image](https://github.com/user-attachments/assets/e8b1d6df-91d6-4e08-af74-f9f70d08f818)
+
+![image](https://github.com/user-attachments/assets/cabe18d1-b6d1-41de-942c-206d41605010)
+
+![image](https://github.com/user-attachments/assets/43b47ad7-aab3-4f8c-b19c-309dd8ab2f61)
+
+![image](https://github.com/user-attachments/assets/2d73a070-65b9-44b5-a952-0499acc33263)
+
+![image](https://github.com/user-attachments/assets/89135587-5772-45a6-b7fc-a2692c642956)
+
+
+
 
 
 
