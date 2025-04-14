@@ -15,49 +15,50 @@ Este tópico detalha a arquitetura de um DataLake para o MVP-F1, abrangendo 75 a
 
 **1. Camada Bronze (Raw/Landing Zone):**
 
-Objetivo: Armazenar os dados brutos e não transformados diretamente das fontes originais, preservando sua integridade e histórico completo. Serve como um arquivo histórico auditável.
+**Objetivo: Armazenar os dados brutos e não transformados diretamente das fontes originais, preservando sua integridade e histórico completo. Serve como um arquivo histórico auditável.**
 
-Fontes de Dados:
-Arquivos CSV (Extraídos do PostgreSQL): Cópias exatas dos arquivos CSV gerados na etapa inicial do ETL do PostgreSQL. Cada arquivo representa uma tabela (ex: races.csv, results.csv, drivers.csv).
-Dados de Web Scraping (Formato Original): Se dados adicionais forem coletados diretamente da web (além do PostgreSQL), eles são armazenados em seu formato original (ex: JSON, HTML brutos).
-Datasets Públicos (Formato Original): Arquivos de datasets públicos baixados (ex: CSV, JSON).
+**Fontes de Dados:**
+* Arquivos CSV (Extraídos do PostgreSQL): Cópias exatas dos arquivos CSV gerados na etapa inicial do ETL do PostgreSQL. Cada arquivo representa uma tabela (ex: races.csv, results.csv, drivers.csv).
+* Dados de Web Scraping (Formato Original): Se dados adicionais forem coletados diretamente da web (além do PostgreSQL), eles são armazenados em seu formato original (ex: JSON, HTML brutos).
+* Datasets Públicos (Formato Original): Arquivos de datasets públicos baixados (ex: CSV, JSON).
 
-Estrutura de Armazenamento:
+**Estrutura de Armazenamento:**
 Organização por fonte de dados e data de ingestão. Exemplo:
 /bronze/postgresql/csv/races/YYYY-MM-DD/races.csv
 /bronze/web_scraping/YYYY-MM-DD/results.json
 /bronze/public_datasets/YYYY-MM-DD/drivers.csv
 Utilização de formatos de arquivo eficientes para armazenamento bruto, como CSV (inicialmente), podendo evoluir para formatos otimizados para Data Lakes (Parquet, Avro) para futuras ingestões diretas.
 
-Processamento:
-Mínimo processamento nesta camada. A principal tarefa é a ingestão e organização dos dados.
-Podem ser aplicadas tarefas básicas de validação de esquema para garantir que os arquivos correspondam às expectativas básicas.
-Spark SQL e Python:
-Utilizados principalmente para leitura e inspeção dos dados brutos.
-Consultas Spark SQL básicas para verificar a estrutura e o conteúdo dos arquivos.
-Scripts Python para automatizar a ingestão e a movimentação de arquivos para esta camada.
+**Processamento:**
+* Mínimo processamento nesta camada. A principal tarefa é a ingestão e organização dos dados.
+* Podem ser aplicadas tarefas básicas de validação de esquema para garantir que os arquivos correspondam às expectativas básicas.
+* Spark SQL e Python:
+* Utilizados principalmente para leitura e inspeção dos dados brutos.
+* Consultas Spark SQL básicas para verificar a estrutura e o conteúdo dos arquivos.
+* Scripts Python para automatizar a ingestão e a movimentação de arquivos para esta camada.
 
 **2. Camada Prata (Cleaned/Standardized Zone):**
 
-Objetivo: Limpar, padronizar e estruturar os dados da camada Bronze para torná-los consistentes e prontos para análise. Aplicam-se transformações básicas para garantir a qualidade dos dados.
+**Objetivo: Limpar, padronizar e estruturar os dados da camada Bronze para torná-los consistentes e prontos para análise. Aplicam-se transformações básicas para garantir a qualidade dos dados.**
 
 Processamento (com Spark SQL e Python):
-Limpeza de Dados:
-Tratamento de valores ausentes (imputação básica ou remoção, com documentação).
-Correção de erros de digitação e inconsistências nos dados (ex: nomes de equipes, nacionalidades).
-Conversão de tipos de dados para formatos consistentes (ex: datas, números).
 
-Padronização:
-Unificação de formatos de data e hora.
-Padronização de nomes de pilotos e equipes.
-Criação de identificadores únicos consistentes (business keys).
+**Limpeza de Dados:**
+* Tratamento de valores ausentes (imputação básica ou remoção, com documentação).
+* Correção de erros de digitação e inconsistências nos dados (ex: nomes de equipes, nacionalidades).
+* Conversão de tipos de dados para formatos consistentes (ex: datas, números).
 
-Estruturação:
-Criação de tabelas gerenciadas ou externas no DataLake, seguindo um esquema bem definido (semelhante ao modelo Snowflake inicial).
-Utilização de formatos de arquivo otimizados para leitura e processamento analítico (Parquet recomendado devido à eficiência e suporte a esquemas).
+**Padronização:**
+* Unificação de formatos de data e hora.
+* Padronização de nomes de pilotos e equipes.
+* Criação de identificadores únicos consistentes (business keys).
 
-Enriquecimento Básico:
-Criação de colunas derivadas simples, como ano da corrida a partir da data.
+**Estruturação:**
+* Criação de tabelas gerenciadas ou externas no DataLake, seguindo um esquema bem definido (semelhante ao modelo Snowflake inicial).
+* Utilização de formatos de arquivo otimizados para leitura e processamento analítico (Parquet recomendado devido à eficiência e suporte a esquemas).
+
+**Enriquecimento Básico:**
+* Criação de colunas derivadas simples, como ano da corrida a partir da data.
 
 Estrutura de Armazenamento:
 Organização em tabelas lógicas (Delta Tables no Fabric para funcionalidades ACID e versionamento):
@@ -68,24 +69,25 @@ Organização em tabelas lógicas (Delta Tables no Fabric para funcionalidades A
 /prata/races/
 /prata/results/
 Formato de arquivo Parquet com particionamento estratégico (ex: por ano da temporada para otimizar consultas).
-Spark SQL e Python:
-Utilizados extensivamente para implementar a lógica de limpeza, padronização e estruturação dos dados.
-DataFrames do PySpark para manipulação e transformação dos dados.
-Consultas Spark SQL para validar a qualidade dos dados após as transformações.
-Pipelines de dados no Fabric podem orquestrar os jobs Spark para processamento da camada Bronze para a Prata.
+
+**Spark SQL e Python:**
+* Utilizados extensivamente para implementar a lógica de limpeza, padronização e estruturação dos dados.
+* DataFrames do PySpark para manipulação e transformação dos dados.
+* Consultas Spark SQL para validar a qualidade dos dados após as transformações.
+* Pipelines de dados no Fabric podem orquestrar os jobs Spark para processamento da camada Bronze para a Prata.
 
 **3. Camada Ouro (Curated/Business Zone):**
 
-Objetivo: Fornecer dados altamente refinados, agregados e modelados para atender a necessidades específicas de análise e geração de insights para tomada de decisões. Esta camada é otimizada para consultas analíticas e visualização.
+**Objetivo: Fornecer dados altamente refinados, agregados e modelados para atender a necessidades específicas de análise e geração de insights para tomada de decisões. Esta camada é otimizada para consultas analíticas e visualização.**
 
-Processamento (com Spark SQL e Python):
+* **Processamento (com Spark SQL e Python):**
 Modelagem de Dados Avançada (Esquema Snowflake): Implementação completa do esquema Snowflake com tabelas de dimensão normalizadas e uma tabela de fatos central (fact_race_results) para otimizar consultas de análise histórica.
 
-Agregações e Cálculos:
+* **Agregações e Cálculos:**
 Cálculo de métricas de desempenho chave (total de vitórias por piloto/equipe, pódios, pontos por temporada, etc.).
 Criação de visões agregadas para facilitar a análise por diferentes dimensões (ex: desempenho por nacionalidade, desempenho em diferentes tipos de circuito).
 
-Enriquecimento Avançado:
+* **Enriquecimento Avançado:**
 Integração com dados externos (se aplicável em futuras expansões, como dados climáticos, dados geográficos detalhados dos circuitos).
 Criação de indicadores de desempenho (KPIs) relevantes para a análise da F1.
 Estrutura de Armazenamento:
@@ -101,18 +103,21 @@ Organização em tabelas lógicas (Delta Tables) otimizadas para consultas anal�
 
 Formato de arquivo Parquet com particionamento e clustering otimizados para os padrões de consulta esperados.
 
-Criando a Camada Ouro do MVP-F1 no Data Lake MVP-F1 no Microsoft Fabric
-Assumindo que você já possui um Data Lakehouse chamado "MVP-F1" no seu workspace do Microsoft Fabric e que as camadas Bronze e Prata já foram construídas com os dados relevantes da Fórmula 1, vamos detalhar os passos para criar a Camada Ouro.
+**Criando a Camada Ouro do MVP-F1 no Data Lake MVP-F1 no Microsoft Fabric**
 
-Objetivo da Camada Ouro no MVP-F1:
+**Objetivo da Camada Ouro no MVP-F1:**
 
-A Camada Ouro terá como foco fornecer dados altamente refinados e modelados para atender a casos de uso específicos do seu MVP-F1. Alguns exemplos de dados que podem residir na Camada Ouro incluem:
+**A Camada Ouro terá como foco fornecer dados altamente refinados e modelados para atender a casos de uso específicos do seu MVP-F1. Alguns exemplos de dados que podem residir na Camada Ouro incluem:**
 
-Ranking de Pilotos: Listagem dos pilotos ordenados por diferentes métricas (vitórias, pódios, pontos totais, etc.).
-Ranking de Construtores: Listagem dos construtores ordenados por diferentes métricas (vitórias, pódios, pontos totais, etc.).
-Estatísticas Agregadas: Resumos estatísticos por piloto, construtor, temporada, corrida, etc.
-Tabelas de Dimensão: Tabelas desnormalizadas e otimizadas para consultas analíticas (por exemplo, pilotos com informações demográficas e estatísticas de carreira).
-Passos para Construir a Camada Ouro:
+* Ranking de Pilotos: Listagem dos pilotos ordenados por diferentes métricas (vitórias, pódios, pontos totais, etc.). 
+
+* Ranking de Construtores: Listagem dos construtores ordenados por diferentes métricas (vitórias, pódios, pontos totais, etc.).
+
+* Estatísticas Agregadas: Resumos estatísticos por piloto, construtor, temporada, corrida, etc.
+
+* Tabelas de Dimensão: Tabelas desnormalizadas e otimizadas para consultas analíticas (por exemplo, pilotos com informações demográficas e estatísticas de carreira).
+
+**Passos para Construir a Camada Ouro:**
 
 Utilizaremos um Notebook Python no Microsoft Fabric para ler os dados da Camada Prata, aplicar transformações e agregá-los para criar as tabelas da Camada Ouro, persistindo-as no formato Delta Lake.
 
