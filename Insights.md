@@ -1,5 +1,8 @@
 **Insights, Estatísticas e Gráficos >> Análise de Dados & Solução de Problemas.**
 
+![image](https://github.com/user-attachments/assets/d76f88e5-b4a7-4367-9f8e-7a79c62ecaeb)
+
+
 
 **Força do Microsoft Fabric com Python e Spark SQL para Análise de Dados no DataLake MVP-F1 (75 Anos)**
 **O Microsoft Fabric, com sua integração nativa de Python e Spark SQL, oferece uma plataforma poderosa e unificada para a análise dos dados históricos da Fórmula 1 no DataLake MVP-F1. Essa combinação permite abordar a análise em duas etapas cruciais: qualidade de dados e solução do problema (geração de insights).**
@@ -85,9 +88,110 @@ _**Força Combinada de Python e Spark SQL no Fabric:**_
 
 Em resumo, o Microsoft Fabric fornece um ambiente robusto e completo para a análise dos dados históricos da Fórmula 1. A combinação da escalabilidade e poder de processamento do Spark SQL com a flexibilidade e as ricas bibliotecas do Python permite realizar desde a limpeza e validação dos dados até a exploração, modelagem e visualização para gerar insights valiosos e embasar a tomada de decisões sobre a rica história do esporte.
 
-Solução de Problemas MVP-F1:
+**>> MVP-F1 Solução de Problemas com Insights :**
+
+![image](https://github.com/user-attachments/assets/98f4abd1-1705-40b9-966b-0e5db203d19e)
+
+
+![image](https://github.com/user-attachments/assets/baaffe5c-9c0e-44c0-a190-7544b6ca2c2b)
+
+
+![image](https://github.com/user-attachments/assets/13498385-bcb8-4406-aa16-aaa439e54686)
+
 
 Perguntas:
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/emers/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/emers/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\,";
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.79in .51in .79in .51in;
+	mso-header-margin:.31in;
+	mso-footer-margin:.31in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;
+	border:.5pt solid windowtext;}
+.xl66
+	{border:.5pt solid windowtext;}
+.xl67
+	{border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Perg | Notebook   MVP_F1_Ranking_Vitorias { Spark SQL } | Análise
+-- | -- | --
+1 | Qual o Ranking de   Vitórias por Pilotos? | Objetivo é ter um   Ranking dos Pilotos com Mais Vitorias em 75 anos de F1.
+2 | Quais são todas as   Equipes que participaram na F1 ao longo de 75 anos? | Listar Todas as   Equipes/Construtores que participaram nos 75 anos de F1.
+3 | Quais são Todos os   Status de Telemetria? | Listar Todos os   Status de Defeitos, NC, Voltas e Conclusão da Corrida pelos Pilotos
+4 | Qual o Ranking de   Vitórias por Construtores ? | Objetivo é ter um   Ranking com a Estatistica de Constrtutores com Mais Vitorias em 75 anos de   F1.
+5 | Qual o Número de   Vitórias GPs da FERRARI? | Benchmark com a   Performance da FERRARI em 75 anos de F1.
+6 | Estatistica > Qual   o Número de Vitórias GPs por Pilotos ? | Realizar uma   Estatística de Vitórias dos Pilotos em cada Temporada F1.
+7 | Qual o Número de   Vitórias GPs por Ano ? | Realizar uma Análise   de Vitórias dos Pilotos em cada Temporada F1.
+8 | Qual o Ranking Pontuação do   Campeonato por Pilotos por Ano | Objetivo é Medir o Percentual de   Aproveitamento dos Pontos Disputados na Temporada
+9 | Classificação de Pilotos por Ano | Realizar uma Estatística com   Somatorio de Pontos dos Pilotos na Temporada F1.
+10 | Classificação de   Construtores por Ano. | Realizar uma   Estatística com Somatorio de Pontos dos Construtores na Temporada F1.
+11 | Ranking de Pilotos   Campeões | Objetivo é ter um   Ranking do Somatorio de Pontos dos Pilotos na Temporada F1.
+12 | Estatística de   Pilotos mais Vitoriosos | Objetivo é ter Um   Ranking com TODOS os Pilotos Campeõesnos 75 anos de F1;
+13 | Ranking de   Construtores Campeões | Objetivo é Listar as   Equipes mais Vitoriosas no Campeonato de Construtores nos 75 anos de F1.
+14 | Estatistica de   Construtores mais Vitoriosos | Objetivo é ter Um   Ranking com TODOS as Equipes Vitoriosas com sua respectiva pontuação.
+15 | Estatistica de   Campeonato de Construtores por Ano | Objetivo é ter Um   Ranking com TODAS as Equipes CAMPEÂS em Cada Ano nos 75 anos de F1.
+16 | Estatistica de   Performance Ayrton Senna nos 10 anos de F1 | Objetivo é ter   Estatística das 41 Vitórias de Ayrton Senna por Temporada.
+
+
+
+</body>
+
+</html>
+
+
 
 >> 1. Qual o Ranking de Vitórias por Pilotos?
 
