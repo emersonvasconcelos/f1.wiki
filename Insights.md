@@ -99,6 +99,18 @@ Em resumo, o Microsoft Fabric fornece um ambiente robusto e completo para a aná
 ![image](https://github.com/user-attachments/assets/13498385-bcb8-4406-aa16-aaa439e54686)
 
 
+![image](https://github.com/user-attachments/assets/43bd8ec6-2d44-48cc-8466-b4eaccebe4f6)
+
+
+![image](https://github.com/user-attachments/assets/92a4db59-a270-4092-b660-0232ea0181e3)
+
+
+![image](https://github.com/user-attachments/assets/06f4ed61-3b17-4ef8-87b4-32ccfa847d22)
+
+
+![image](https://github.com/user-attachments/assets/d8509346-6d5c-4cb3-a0c5-8e035539f4f5)
+
+
 Perguntas:
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
